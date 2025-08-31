@@ -1,0 +1,53 @@
+{
+  "example_trials": [
+    {
+      "title": "Efficacy and Safety of Novel Diabetes Medication in Type 2 Diabetes Patients",
+      "objectives": "To evaluate the efficacy, safety, and tolerability of a new oral antidiabetic medication compared to standard care in adult patients with inadequately controlled Type 2 diabetes mellitus",
+      "methodology": "Randomized, double-blind, placebo-controlled, multicenter Phase III clinical trial. 500 participants aged 18-75 years with HbA1c levels between 7.5% and 10.5% were randomized to receive either the investigational drug or placebo for 24 weeks",
+      "results": "The primary endpoint of HbA1c reduction was met with a mean reduction of 1.2% in the treatment group compared to 0.3% in the placebo group (p<0.001). Secondary endpoints including fasting plasma glucose and postprandial glucose levels also showed significant improvements",
+      "conclusion": "The novel diabetes medication demonstrates significant efficacy in reducing HbA1c levels and improving glycemic control in Type 2 diabetes patients, with a favorable safety profile"
+    },
+    {
+      "title": "Immunotherapy Treatment for Advanced Non-Small Cell Lung Cancer",
+      "objectives": "To assess the safety and efficacy of combination immunotherapy in patients with advanced or metastatic non-small cell lung cancer who have progressed on previous chemotherapy",
+      "methodology": "Open-label, single-arm Phase II study enrolling 150 patients with histologically confirmed NSCLC. Patients received combination immunotherapy every 3 weeks for up to 2 years or until disease progression",
+      "results": "Overall response rate was 28% with 5 complete responses and 37 partial responses. Median progression-free survival was 6.2 months and median overall survival was 15.8 months. Treatment-related adverse events were manageable",
+      "conclusion": "Combination immunotherapy shows promising activity in advanced NSCLC with manageable toxicity, supporting further investigation in larger randomized trials"
+    },
+    {
+      "title": "Preventive Vaccine for Alzheimer's Disease in High-Risk Elderly Population",
+      "objectives": "To evaluate the safety and immunogenicity of a novel Alzheimer's disease vaccine in cognitively normal elderly individuals at high risk for developing dementia",
+      "methodology": "Randomized, double-blind, placebo-controlled Phase I/II trial. 200 participants aged 65-80 years with positive family history and APOE4 carrier status received either vaccine or placebo at 0, 1, and 6 months",
+      "results": "The vaccine was well-tolerated with no serious adverse events. 85% of vaccinated participants developed detectable antibody responses against amyloid-beta protein. Cognitive assessments remained stable over 18 months of follow-up",
+      "conclusion": "The Alzheimer's vaccine demonstrates good safety and immunogenicity profiles, warranting further investigation in larger Phase III trials to assess clinical efficacy"
+    },
+    {
+      "title": "Minimal Information Trial",
+      "objectives": "To test the system with minimal required information",
+      "methodology": "",
+      "results": "",
+      "conclusion": ""
+    }
+  ],
+  "api_testing": {
+    "endpoints": [
+      "GET / - API information",
+      "GET /health - Health check",
+      "POST /generate - AI-powered report generation",
+      "POST /generate-simple - Template-based report generation"
+    ],
+    "required_fields": ["title", "objectives"],
+    "optional_fields": ["methodology", "results", "conclusion"]
+  },
+  "deployment_urls": {
+    "local_development": {
+      "frontend": "http://localhost:3000",
+      "backend": "http://localhost:8000",
+      "api_docs": "http://localhost:8000/docs"
+    },
+    "production": {
+      "frontend": "https://your-app.vercel.app",
+      "backend": "https://your-api.render.com"
+    }
+  }
+}

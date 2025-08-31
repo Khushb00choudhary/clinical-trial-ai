@@ -1,0 +1,37 @@
+You are an expert Python + AI + Fullstack assistant.  
+I want to build a project called **AI-driven Predictive Text Generator for Clinical Trial Reports**.
+
+Requirements:
+1. **Backend**:
+   - Use **FastAPI** (Python) for API.
+   - Load a simple NLP model (e.g., Hugging Face transformer or GPT-like model).
+   - Create an endpoint `/generate` that takes trial context (title, objectives, results, etc.) and returns AI-generated predictive text.
+   - Add CORS support for frontend access.
+   - Include `requirements.txt`.
+
+2. **Frontend**:
+   - Use **Next.js (React)** with Tailwind CSS.
+   - Simple UI: input form (trial context) + button → calls backend → displays generated report text.
+   - Deployable on Vercel.
+
+3. **Project Structure**:
+clinical-trial-ai/
+├── backend/
+│ ├── main.py
+│ ├── requirements.txt
+├── frontend/
+│ ├── pages/
+│ ├── components/
+│ ├── package.json
+├── README.md
+
+
+
+4. **GitHub & Deployment**:
+- Add a clear `README.md` with instructions for running locally + deploying on Vercel.
+- Frontend hosted on **Vercel**.
+- Backend deployed on **Render/Heroku/other free Python hosting** (since Vercel doesn’t support Python directly).  
+- Ensure frontend fetches data from backend API URL.
+
+Your task:
+👉 Generate complete code for backend (FastAPI) + frontend (Next.js), structured as above, with deployment instructions included in README.

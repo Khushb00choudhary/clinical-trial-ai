@@ -1,15 +1,26 @@
-# Clinical Trial AI Generator
+# Clinical Trial AI Generator 🧬
 
-An AI-driven predictive text generator for clinical trial reports, built with FastAPI (Python) and Next.js (React).
+[![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/downloads/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-green.svg)](https://fastapi.tiangolo.com/)
+[![Next.js](https://img.shields.io/badge/Next.js-14.0+-black.svg)](https://nextjs.org/)
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-## 🚀 Features
+An AI-driven predictive text generator for clinical trial reports, built with **FastAPI (Python)** and **Next.js (React)**.
 
-- **AI-Powered Text Generation**: Uses Hugging Face transformers for intelligent report generation
-- **Template-Based Fallback**: Reliable generation even when AI models are unavailable
-- **Modern Web Interface**: Beautiful, responsive UI built with Next.js and Tailwind CSS
-- **Real-time Generation**: Instant report generation with loading states and error handling
-- **Export Options**: Copy to clipboard or download generated reports
-- **Flexible Input**: Support for various clinical trial data fields
+## 🚀 Live Demo
+
+- **Frontend**: [Your Vercel App URL]
+- **Backend**: [Your Render/Heroku URL]
+- **API Docs**: [Your Backend URL]/docs
+
+## ✨ Features
+
+- **🤖 AI-Powered Text Generation**: Uses Hugging Face transformers for intelligent report generation
+- **📋 Template-Based Fallback**: Reliable generation even when AI models are unavailable
+- **🎨 Modern Web Interface**: Beautiful, responsive UI built with Next.js and Tailwind CSS
+- **⚡ Real-time Generation**: Instant report generation with loading states and error handling
+- **📤 Export Options**: Copy to clipboard or download generated reports
+- **🔧 Flexible Input**: Support for various clinical trial data fields
 
 ## 🏗️ Project Structure
 
@@ -17,7 +28,10 @@ An AI-driven predictive text generator for clinical trial reports, built with Fa
 clinical-trial-ai/
 ├── backend/                 # FastAPI Python backend
 │   ├── main.py             # Main API server
-│   └── requirements.txt    # Python dependencies
+│   ├── requirements.txt    # Python dependencies
+│   ├── Procfile           # Heroku deployment
+│   ├── runtime.txt        # Python version
+│   └── test_api.py        # API testing script
 ├── frontend/               # Next.js React frontend
 │   ├── pages/              # Next.js pages
 │   ├── styles/             # CSS and Tailwind styles
@@ -25,6 +39,9 @@ clinical-trial-ai/
 │   ├── tailwind.config.js  # Tailwind CSS configuration
 │   ├── next.config.js      # Next.js configuration
 │   └── tsconfig.json       # TypeScript configuration
+├── deploy.sh               # Linux/macOS deployment script
+├── deploy.bat              # Windows deployment script
+├── demo_data.json          # Example clinical trial data
 └── README.md               # This file
 ```
 
@@ -54,7 +71,7 @@ clinical-trial-ai/
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/YOUR_USERNAME/clinical-trial-ai.git
 cd clinical-trial-ai
 ```
 
@@ -135,11 +152,11 @@ The frontend will be available at `http://localhost:3000`
 
 ### Frontend Deployment (Vercel)
 
-1. **Push to GitHub**: Ensure your code is in a GitHub repository
+1. **Push to GitHub**: Ensure your code is in this GitHub repository
 
 2. **Connect to Vercel**:
    - Go to [vercel.com](https://vercel.com)
-   - Import your GitHub repository
+   - Import this GitHub repository
    - Set environment variables:
      - `NEXT_PUBLIC_API_URL`: Your backend API URL
 
@@ -150,7 +167,7 @@ The frontend will be available at `http://localhost:3000`
 1. **Create Render Account**: Sign up at [render.com](https://render.com)
 
 2. **New Web Service**:
-   - Connect your GitHub repository
+   - Connect this GitHub repository
    - Set build command: `pip install -r requirements.txt`
    - Set start command: `python main.py`
    - Set environment variables if needed
@@ -175,7 +192,7 @@ The frontend will be available at `http://localhost:3000`
 
 ### Model Configuration
 
-The backend uses Microsoft's DialoGPT-medium model by default. You can modify `main.py` to use different models:
+The backend uses Microsoft's DialoGPT-medium model by default. You can modify `backend/main.py` to use different models:
 
 ```python
 # Change model here
@@ -188,7 +205,7 @@ model_name = "microsoft/DialoGPT-medium"
 
 ```bash
 cd backend
-python -m pytest  # If you add tests
+python test_api.py
 ```
 
 ### Frontend Testing
@@ -218,9 +235,9 @@ npm run lint      # Run linter
 
 ### Adding New Features
 
-1. **Backend**: Add new endpoints in `main.py`
+1. **Backend**: Add new endpoints in `backend/main.py`
 2. **Frontend**: Create new components in `frontend/components/`
-3. **Styling**: Use Tailwind CSS classes or extend `globals.css`
+3. **Styling**: Use Tailwind CSS classes or extend `frontend/styles/globals.css`
 
 ### Code Style
 
@@ -230,15 +247,15 @@ npm run lint      # Run linter
 
 ## 🤝 Contributing
 
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests if applicable
-5. Submit a pull request
+1. Fork this repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
 ## 📄 License
 
-This project is licensed under the MIT License.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 🆘 Troubleshooting
 
@@ -253,6 +270,7 @@ This project is licensed under the MIT License.
 - Check the logs in your terminal
 - Verify environment variables are set correctly
 - Ensure all dependencies are installed
+- Open an issue on GitHub
 
 ## 🔮 Future Enhancements
 
@@ -263,6 +281,15 @@ This project is licensed under the MIT License.
 - [ ] Real-time collaboration features
 - [ ] Advanced NLP capabilities
 
+## 📊 Project Stats
+
+![GitHub stars](https://img.shields.io/github/stars/YOUR_USERNAME/clinical-trial-ai)
+![GitHub forks](https://img.shields.io/github/forks/YOUR_USERNAME/clinical-trial-ai)
+![GitHub issues](https://img.shields.io/github/issues/YOUR_USERNAME/clinical-trial-ai)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/YOUR_USERNAME/clinical-trial-ai)
+
 ---
 
 **Built with ❤️ using FastAPI, Next.js, and AI**
+
+**⭐ Star this repository if you find it helpful!**
